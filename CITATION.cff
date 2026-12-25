@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+type: software
+title: "DecisionLatch: Decision revalidation research"
+abstract: "Offline research components for studying which approved decisions need another review when their supporting facts change."
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/vishwanathmuthuraman/decision-change-lab"
+authors:
+  - given-names: "Vishwanath Annamalai"
+    family-names: "Muthuraman"
+    orcid: "https://orcid.org/0009-0001-1155-8929"
+keywords:
+  - "AI agents"
+  - "approvals"
+  - "evidence provenance"
+  - "decision revalidation"
